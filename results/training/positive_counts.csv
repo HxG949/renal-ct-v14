@@ -1,0 +1,5 @@
+dataset,stage,tiles,positive_tiles,negative_tiles,case_ids_with_positive
+KiTS23,baseline,14691,9376,5315,380
+RCC-AID,baseline,4325,982,3343,40
+KiTS23,filtered,13646,8331,5315,373
+RCC-AID,filtered,4257,914,3343,38

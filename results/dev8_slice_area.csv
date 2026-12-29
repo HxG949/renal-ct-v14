@@ -1,0 +1,16 @@
+stage,area_px,slices,tp,fp,fn,missed_without_box
+baseline,0,482,0,67,0,0
+baseline,1-255,13,0,5,13,8
+baseline,256+,116,96,41,20,15
+tta_local,0,482,0,158,0,0
+tta_local,1-255,13,2,9,11,5
+tta_local,256+,116,104,46,12,5
+supported,0,482,0,79,0,0
+supported,1-255,13,2,6,11,6
+supported,256+,116,104,44,12,7
+supported_stable,0,482,0,56,0,0
+supported_stable,1-255,13,2,4,11,7
+supported_stable,256+,116,104,33,12,8
+final,0,482,0,18,0,0
+final,1-255,13,2,0,11,11
+final,256+,116,104,9,12,9

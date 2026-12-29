@@ -1,0 +1,23 @@
+{
+  "layout": "native",
+  "channels": "neighbors",
+  "window": [-200, 300],
+  "class_id": 0,
+  "image_size": 512,
+  "tile": 256,
+  "stride": 128,
+  "batch": 9,
+  "confidence": 0.25,
+  "nms_iou": 0.7,
+  "merge_iou": 0.5,
+  "max_det": 20,
+  "tta_gate": 0.5,
+  "tta_size": 416,
+  "filter_tracks": true,
+  "link_iou": 0.25,
+  "max_gap": 3,
+  "min_track": 7,
+  "small_side": 32,
+  "refine_mm": 2.0,
+  "label_id": 2
+}

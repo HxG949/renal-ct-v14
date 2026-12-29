@@ -1,0 +1,23 @@
+{
+  "layout": "ras_xy",
+  "channels": "repeat",
+  "window": [-160, 240],
+  "class_id": 0,
+  "image_size": 512,
+  "tile": 0,
+  "stride": 0,
+  "batch": 1,
+  "confidence": 0.25,
+  "nms_iou": 0.7,
+  "merge_iou": 0.5,
+  "max_det": 100,
+  "tta_gate": 0.0,
+  "tta_size": 416,
+  "filter_tracks": false,
+  "link_iou": 0.25,
+  "max_gap": 3,
+  "min_track": 7,
+  "small_side": 32,
+  "refine_mm": 2.0,
+  "label_id": 2
+}

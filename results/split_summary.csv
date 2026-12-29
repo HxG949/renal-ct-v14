@@ -1,0 +1,5 @@
+dataset,role,case_ids,ct_slices,positive,negative,A_tiles,B_tiles
+KiTS23,train,380,74321,9541,64780,14691,13646
+RCC-AID,train,40,4434,1091,3343,4325,4257
+RCC-AID,development,8,611,129,482,611,598
+RCC-AID,historical_test_V9_V10,20,1626,359,1267,N/A,N/A
